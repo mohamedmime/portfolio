@@ -1,0 +1,1 @@
+Mohamed Mime portfolio. Open index.html in a browser. Contact buttons link directly to WhatsApp, email and Instagram. The Send Message form opens the visitor’s email application; it does not send email from a server. Videos require an internet connection.
