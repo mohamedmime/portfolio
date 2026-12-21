@@ -63,7 +63,7 @@ background:var(--bg);color:var(--ink);font:400 17px/1.6 'Instrument Sans',system
 .mm .card li:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amb);margin-right:12px}
 /* case */
 .mm .case{background:var(--sf);border-block:1px solid var(--line)}
-.mm .case .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.mm .case .w{display:block}
 .mm .case .frame{margin:0;max-width:300px}
 .mm .flow{display:grid;gap:22px;margin:30px 0}.mm .flow div{border-left:2px solid var(--amb);padding-left:20px}
 .mm .flow b{display:block;font:700 24px 'Big Shoulders Display'}.mm .flow p{color:var(--mute)}
@@ -156,7 +156,7 @@ background:var(--bg);color:var(--ink);font:400 17px/1.6 'Instrument Sans',system
 </div></section>
 
 <section class="case" id="mm-case"><div class="w">
-<div class="frame"><a class="play" id="caseLink" href="#" target="_blank" rel="noopener" aria-label="Play case study"><span><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></a></div>
+
 <div>
 <h2 id="cTitle"></h2>
 <div class="flow" id="cFlow"></div>
@@ -284,7 +284,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidd
 // services
 $('svc').innerHTML=C.services.map(function(s){return'<div class="card"><h3>'+s.n+'</h3><ul>'+s.l.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn o" href="#mm-contact">Discuss an opportunity</a></div>'}).join('');
 // case
-$('cTitle').textContent=C.cs.t;$('caseLink').href=C.cs.u||'#mm-work';
+$('cTitle').textContent=C.cs.t;
 $('cFlow').innerHTML=C.cs.flow.map(function(x){return'<div><b>'+x[0]+'</b><p>'+x[1]+'</p></div>'}).join('');
 $('cRes').innerHTML=C.cs.res.map(function(x){return'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
 // quotes / about
